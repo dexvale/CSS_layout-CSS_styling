@@ -1,0 +1,7 @@
+.column-container{
+    display: block;
+}
+.column{
+    display: inline-block;
+    width: 200px;
+}

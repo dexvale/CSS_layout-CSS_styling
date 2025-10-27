@@ -1,0 +1,9 @@
+.floating-item{
+    width: 200px;
+    height: 150px;
+    margin-right: 10px;
+    float: left;
+}
+.text{
+    width: 300px;
+}

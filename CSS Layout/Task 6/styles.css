@@ -1,0 +1,9 @@
+.flex-container{
+    display: flex;
+}
+.flex-item{
+    width: 100px;
+    height: 150px;
+    margin-right: 10px;
+    padding: 0;
+}
